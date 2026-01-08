@@ -1,0 +1,20 @@
+{
+  "label2id": {
+    "B-METRIC": 0,
+    "B-TIME": 1,
+    "B-VALUE": 2,
+    "I-METRIC": 3,
+    "I-TIME": 4,
+    "I-VALUE": 5,
+    "O": 6
+  },
+  "id2label": {
+    "0": "B-METRIC",
+    "1": "B-TIME",
+    "2": "B-VALUE",
+    "3": "I-METRIC",
+    "4": "I-TIME",
+    "5": "I-VALUE",
+    "6": "O"
+  }
+}
